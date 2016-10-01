@@ -1,3 +1,3 @@
 Welcome to the fairsharely wiki!
 
-[expense records example]
+[[expense records example]]
