@@ -1,5 +1,6 @@
 Expense record example:
 
+```
   {
     "amount": 85,
     "description": "zipline for two",
@@ -14,3 +15,4 @@ Expense record example:
     "paid_by": "u1@example.com",
     "share_by": [ "u1@example.com", "u2@example.com", "u3@example.com"]
   }
+```
